@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>할부이자 계산기 | 이진혁 과장 · 메르세데스-벤츠 삼성전시장</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">MB</span>
+      <span>
+        <span class="brand-text"><b>이진혁</b> 과장</span><br>
+        <span class="brand-sub">MERCEDES-BENZ · SAMSUNG SHOWROOM</span>
+      </span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">홈</a>
+      <a href="promotion.html">프로모션</a>
+      <a href="models.html">모델 라인업</a>
+      <a href="finance.html" class="active">할부계산기</a>
+      <a href="mou.html">MOU 제휴사</a>
+      <a href="index.html#consult">시승·상담</a>
+    </nav>
+    <div class="topbar-cta">
+      <a href="tel:01088023617" class="btn-mini"><span class="label-full">☎</span> 010-8802-3617</a>
+      <a href="index.html#consult" class="btn-mini solid">상담 신청</a>
+    </div>
+    <button class="nav-toggle" aria-label="메뉴 열기">☰</button>
+  </div>
+</header>
+
+<div class="pagehead">
+  <div class="wrap">
+    <p class="section-eyebrow">Finance Simulator</p>
+    <h1>월 납입금, 미리 계산해보세요</h1>
+    <p>차량가·계약금·할부기간·이자율을 조절하면 예상 월 납입금과 총 이자를 바로 확인할 수 있습니다. 정확한 실행 금리는 상담 시 다시 확인해드립니다.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="calc-box reveal">
+      <div class="calc-grid">
+        <div class="calc-field" style="grid-column:1/-1;">
+          <label>차량 가격 <span id="calc-price-out">10,000만원</span></label>
+          <input type="range" id="calc-price" min="4000" max="30000" step="100" value="10000">
+        </div>
+        <div class="calc-field">
+          <label>계약금 비중 <span id="calc-down-out">20%</span></label>
+          <input type="range" id="calc-down" min="0" max="80" step="5" value="20">
+        </div>
+        <div class="calc-field">
+          <label>연 이자율 <span id="calc-rate-out">6%</span></label>
+          <input type="range" id="calc-rate" min="0" max="12" step="0.1" value="6">
+        </div>
+        <div class="calc-field">
+          <label>할부 기간 <span id="calc-months-out">36개월</span></label>
+          <input type="range" id="calc-months" min="12" max="60" step="12" value="36">
+        </div>
+        <div class="calc-field">
+          <label>만기 잔가 (balloon) <span id="calc-balloon-out">30%</span></label>
+          <input type="range" id="calc-balloon" min="0" max="60" step="5" value="30">
+        </div>
+      </div>
+
+      <div class="calc-result">
+        <div>
+          <div class="lbl">예상 월 납입금</div>
+          <div class="val" id="res-monthly">-</div>
+        </div>
+        <div>
+          <div class="lbl">총 이자</div>
+          <div class="val" id="res-total-interest">-</div>
+        </div>
+        <div>
+          <div class="lbl">총 납입 금액</div>
+          <div class="val" id="res-total">-</div>
+        </div>
+      </div>
+      <p class="calc-note">본 계산기는 등록·취득 관련 제세공과금이 제외된 개략 시뮬레이션이며, 실제 승인 금리와 프로모션 이자율은 카드사·캐피탈사 심사 결과에 따라 달라질 수 있습니다. 정확한 조건은 상담 시 함께 확인해드립니다.</p>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0;">
+  <div class="wrap">
+    <div class="consult reveal">
+      <div>
+        <h2>이 조건으로 상담받고 싶다면</h2>
+        <p>지금 계산한 조건을 그대로 전달해드리면, 실제 적용 가능한 금리와 프로모션을 확인해서 안내드립니다.</p>
+        <div class="consult-links">
+          <a href="tel:01088023617">전화 상담 <span>010-8802-3617 →</span></a>
+          <a href="https://open.kakao.com/" target="_blank" rel="noopener">카카오톡 상담 <span>바로 채팅 →</span></a>
+        </div>
+      </div>
+      <div>
+        <a href="index.html#consult" class="btn btn-primary btn-block">이 조건으로 상담 신청</a>
+        <a href="promotion.html" class="btn btn-outline btn-block" style="margin-top:10px;">8월 프로모션 다시 보기</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <div class="brand-text" style="font-size:15px; margin-bottom:6px;"><b>이진혁</b> 과장 · 메르세데스-벤츠 삼성전시장</div>
+        <div style="font-size:12.5px; color:#6B7383;">서울특별시 강남구 영동대로 334 (대치동)</div>
+      </div>
+      <nav class="footer-nav">
+        <a href="promotion.html">프로모션</a>
+        <a href="models.html">모델 라인업</a>
+        <a href="finance.html">할부계산기</a>
+        <a href="mou.html">MOU 제휴사</a>
+        <a href="index.html#consult">시승·상담</a>
+      </nav>
+    </div>
+    <p class="fine">메르세데스-벤츠 코리아 공식딜러 삼성전시장 소속 · 세일즈 컨설턴트 <b>이진혁</b><br>
+    본 사이트는 이진혁 세일즈 컨설턴트의 개인 운영 채널이며, 메르세데스-벤츠 코리아 공식 사이트가 아닙니다.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
